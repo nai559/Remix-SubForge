@@ -1,0 +1,8 @@
+{
+  "name": "Remix SubForge",
+  "description": "Real-time audio rebass studio with octave-down sub-bass synthesis, Fixed Hz lock, Low/High cutoff boost, vocal preservation, live Hz spectrum, 7-band EQ, speed controls, and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

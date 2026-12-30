@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">SubForge</string>
+    <string name="app_tagline">Rebass Mastering Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_tone">Bass Tone</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_eq">EQ</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_export">Export</string>
+
+    <!-- Bass Tone Generator -->
+    <string name="tone_title">Pure Sine Bass Generator</string>
+    <string name="tone_subtitle">Clean 20–80 Hz sine waves for subwoofers, amps &amp; enclosure tuning</string>
+    <string name="tone_play">Play Tone</string>
+    <string name="tone_stop">Stop Tone</string>
+    <string name="tone_sweep_title">Frequency Sweep Control</string>
+    <string name="tone_auto_sweep">Auto Sweep</string>
+    <string name="tone_stop_sweep">Stop Sweep</string>
+    <string name="tone_smooth_glide">Smooth Glide</string>
+    <string name="tone_output_level">Output Level</string>
+    <string name="tone_presets_title">Quick Bass Presets</string>
+    <string name="tone_bass_drop">BASS DROP 78→28 Hz</string>
+    <string name="tone_subwoofer_cd">Animated virtual subwoofer vibrating with active bass frequency</string>
+
+    <!-- Studio & Source -->
+    <string name="source_import_audio">Import Audio</string>
+    <string name="source_live_listen">Live Listen</string>
+    <string name="source_live_stop">Stop Live</string>
+    <string name="source_reference_tracks">Reference Tracks</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_bypass">Bypass</string>
+    <string name="action_processed">Active</string>
+    <string name="action_auto_tune">Auto Rebass</string>
+
+    <!-- Rebass Engine -->
+    <string name="rebass_mode_title">Sub-Bass Synthesis Mode</string>
+    <string name="mode_auto">Auto Rebass</string>
+    <string name="mode_octave">Octave-Down</string>
+    <string name="mode_fixed">Fixed Hz Lock</string>
+    <string name="fixed_freq_label">Fixed Target Frequency</string>
+    <string name="cutoff_range_title">Target Bass Band (DownLow Cutoff)</string>
+    <string name="low_cutoff_label">Low Cutoff</string>
+    <string name="high_cutoff_label">High Cutoff</string>
+    <string name="bass_boost_label">Bass Boost</string>
+    <string name="sub_mix_label">Sub-Harmonic Mix</string>
+    <string name="speed_control_title">Playback Speed &amp; Pitch</string>
+    <string name="vocal_preserve_title">Vocal Preservation</string>
+    <string name="vocal_preserve_desc">Isolates 300 Hz – 3.8 kHz vocal band from sub-bass saturation</string>
+    <string name="limiter_label">Soft-Clip Brickwall Limiter</string>
+
+    <!-- Spectrum -->
+    <string name="spectrum_title">Live Hz Spectrum</string>
+    <string name="spectrum_peak_label">Peak</string>
+    <string name="spectrum_sub_energy">Sub Energy</string>
+
+    <!-- EQ -->
+    <string name="eq_title">7-Band Hz Equalizer</string>
+    <string name="eq_reset">Flatten EQ</string>
+    <string name="eq_preamp">Master Output Gain</string>
+
+    <!-- Presets -->
+    <string name="presets_title">Rebass Presets</string>
+    <string name="presets_save_current">Save Current</string>
+    <string name="presets_custom_section">Your Saved Presets</string>
+    <string name="presets_factory_section">Studio Factory Presets</string>
+    <string name="presets_empty_custom">No custom presets saved yet. Dial in your sub-bass curve and save it here.</string>
+
+    <!-- Export -->
+    <string name="export_title">Render &amp; Export Audio</string>
+    <string name="export_format_title">Output Format</string>
+    <string name="export_sample_rate_title">Sample Rate</string>
+    <string name="export_chain_summary">Active Mastering Chain</string>
+    <string name="export_button">Export Rebassed Audio</string>
+    <string name="export_rendering">Rendering DSP chain…</string>
+    <string name="export_success">Exported successfully</string>
+    <string name="export_live_warning">Select a loaded audio file or reference track to render an offline export.</string>
+
+    <!-- Permissions & Feedback -->
+    <string name="mic_permission_rationale">Microphone access lets Auto Rebass listen to external audio in real time and synthesize an octave-deeper sub-bass layer. Use headphones to avoid feedback.</string>
+    <string name="mic_permission_denied">Microphone permission is required for Live Listen mode.</string>
+</resources>
